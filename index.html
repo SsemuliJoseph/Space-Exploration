@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Space Exploration</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">🚀 Space Exploration</div>
+      <ul>
+        <li><a href="#planets">Planets</a></li>
+        <li><a href="#missions">Missions</a></li>
+        <li><a href="#facts">Facts</a></li>
+      </ul>
+    </nav>
+    <div class="hero">
+      <h1>Explore the Universe</h1>
+      <p>Journey through the cosmos and discover the wonders of our solar system.</p>
+      <a href="#planets" class="btn">Start Exploring</a>
+    </div>
+  </header>
+
+  <section id="planets">
+    <h2>Our Solar System</h2>
+    <div class="planet-grid">
+      <div class="planet-card" data-planet="Mercury">
+        <div class="planet-icon mercury"></div>
+        <h3>Mercury</h3>
+        <p>The smallest and innermost planet, with extreme temperature swings.</p>
+        <span class="tag">Rocky</span>
+      </div>
+      <div class="planet-card" data-planet="Venus">
+        <div class="planet-icon venus"></div>
+        <h3>Venus</h3>
+        <p>The hottest planet with a thick, toxic atmosphere of carbon dioxide.</p>
+        <span class="tag">Rocky</span>
+      </div>
+      <div class="planet-card" data-planet="Earth">
+        <div class="planet-icon earth"></div>
+        <h3>Earth</h3>
+        <p>Our home planet — the only known world teeming with life.</p>
+        <span class="tag">Rocky</span>
+      </div>
+      <div class="planet-card" data-planet="Mars">
+        <div class="planet-icon mars"></div>
+        <h3>Mars</h3>
+        <p>The Red Planet with the tallest volcano in the solar system.</p>
+        <span class="tag">Rocky</span>
+      </div>
+      <div class="planet-card" data-planet="Jupiter">
+        <div class="planet-icon jupiter"></div>
+        <h3>Jupiter</h3>
+        <p>The largest planet, a gas giant with a centuries-old storm called the Great Red Spot.</p>
+        <span class="tag">Gas Giant</span>
+      </div>
+      <div class="planet-card" data-planet="Saturn">
+        <div class="planet-icon saturn"></div>
+        <h3>Saturn</h3>
+        <p>Famous for its stunning ring system made of ice and rock particles.</p>
+        <span class="tag">Gas Giant</span>
+      </div>
+      <div class="planet-card" data-planet="Uranus">
+        <div class="planet-icon uranus"></div>
+        <h3>Uranus</h3>
+        <p>An ice giant that rotates on its side with a unique axial tilt of 97.77°.</p>
+        <span class="tag">Ice Giant</span>
+      </div>
+      <div class="planet-card" data-planet="Neptune">
+        <div class="planet-icon neptune"></div>
+        <h3>Neptune</h3>
+        <p>The windiest planet, with storms reaching speeds of 2,100 km/h.</p>
+        <span class="tag">Ice Giant</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="missions">
+    <h2>Historic Missions</h2>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-year">1957</div>
+        <div class="timeline-content">
+          <h3>Sputnik 1</h3>
+          <p>The world's first artificial satellite, launched by the Soviet Union, marking the beginning of the Space Age.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-year">1969</div>
+        <div class="timeline-content">
+          <h3>Apollo 11</h3>
+          <p>Neil Armstrong and Buzz Aldrin became the first humans to walk on the Moon on July 20, 1969.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-year">1977</div>
+        <div class="timeline-content">
+          <h3>Voyager 1 &amp; 2</h3>
+          <p>Twin probes launched to explore the outer solar system. Voyager 1 is now in interstellar space.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-year">1990</div>
+        <div class="timeline-content">
+          <h3>Hubble Space Telescope</h3>
+          <p>Launched into orbit, transforming our understanding of the universe with breathtaking deep-space images.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-year">2004</div>
+        <div class="timeline-content">
+          <h3>Mars Rovers</h3>
+          <p>Spirit and Opportunity landed on Mars, discovering evidence of ancient water on the Red Planet.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-year">2021</div>
+        <div class="timeline-content">
+          <h3>James Webb Space Telescope</h3>
+          <p>Launched on Christmas Day, the most powerful space telescope ever built, peering back to the dawn of the universe.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="facts">
+    <h2>Space Facts</h2>
+    <div class="facts-container">
+      <div class="fact-card" id="fact-display">
+        <p id="fact-text">Click the button to reveal a space fact!</p>
+      </div>
+      <button class="btn" id="fact-btn">✨ Random Fact</button>
+    </div>
+  </section>
+
+  <footer>
+    <p>🌌 Space Exploration &copy; 2026 — Reach for the stars.</p>
+  </footer>
+
+  <div id="modal" class="modal hidden">
+    <div class="modal-content">
+      <button class="modal-close" id="modal-close">&times;</button>
+      <h2 id="modal-title"></h2>
+      <p id="modal-body"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
