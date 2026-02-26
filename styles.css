@@ -1,0 +1,18 @@
+body{
+    color: white;
+    background-image: url("Images/tiger.jpg");
+    background-size: cover;
+text-align: center;
+}
+.btn{
+padding: 6px 22px;
+border: solid gold;
+background-color: rgb(19, 64, 7);
+text-shadow: 1px 1px black;
+ font-size: 50px;
+}
+.cta {
+color: red;
+border-bottom: 2px solid  ;
+
+}
